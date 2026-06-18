@@ -1,0 +1,101 @@
+---
+title: "title"
+format:
+  docx:
+    output-file: "file"
+    reference-doc: custom-reference-doc.docx
+  html:
+    embed-resources: true
+bibliography: references.bib
+csl: nlm-citation-sequence-superscript.csl
+crossref:
+  custom:
+    - kind: float
+      key: etbl
+      reference-prefix: "eTable"
+      caption-prefix: "eTable"
+      caption-location: top
+    - kind: float
+      key: efig
+      reference-prefix: "eFigure"
+      caption-prefix: "eFigure"
+---
+
+## Abstract
+
+**Importance:**
+
+**Objective:**
+
+**Design, Setting, and Participants:**
+
+**Main Outcomes and Measures:**
+
+**Results:**
+
+**Conclusions and Relevance:**
+
+{{< pagebreak >}}
+
+## Key Points
+
+**Question:**
+
+**Findings:**
+
+**Meaning:**
+
+{{< pagebreak >}}
+
+## Introduction
+
+## Methods
+
+## Results
+
+## Discussion
+
+## Conclusion
+
+{{< pagebreak >}}
+
+## References
+
+::: {#refs}
+:::
+
+{{< pagebreak >}}
+
+## Tables
+
+{{< pagebreak >}}
+
+## Figures
+
+{{< pagebreak >}}
+
+# Supplemental Material
+
+::: {#etbl-associations}
+```{r}
+#| echo: false
+
+```
+Caption
+:::
+
+{{< pagebreak >}}
+
+:::: landscape
+::: {#etbl-hla-typing}
+```{r}
+#| echo: false
+
+```
+Caption
+:::
+::::
+
+{{< pagebreak >}}
+
+![Caption](/path/to/efig-title.png){#efig-title}
